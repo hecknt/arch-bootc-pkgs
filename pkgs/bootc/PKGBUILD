@@ -19,7 +19,7 @@ makedepends=(cargo
   go-md2man
   git)
 source=("git+$url.git#tag=v$pkgver")
-sha256sums=('41778f6e62e8db8424a812a6b5ce4ebd7f6f44f6db583ef322e2a503fb540359')
+sha256sums=('f41965a86fe837d3bf7f5181229aa2a673aefb0608054b0faf1a0cda6231dec0')
 
 # Arch Linux doesn't have libselinux, so we need to explicitly disable its usage in bootc's build
 _cargo_options=(--no-default-features --features install-to-disk)
