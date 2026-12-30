@@ -1,6 +1,6 @@
 pkgbase = uupd
 	pkgdesc = Centralized update service/checker made for Universal Blue
-	pkgver = 1.5.10
+	pkgver = 1.6.0
 	pkgrel = 1
 	url = https://github.com/ublue-os/uupd
 	arch = x86_64
@@ -13,7 +13,7 @@ pkgbase = uupd
 	optdepends = bootc
 	optdepends = distrobox
 	optdepends = flatpak
-	source = https://github.com/ublue-os/uupd/archive/refs/tags/v1.5.10.tar.gz
-	sha256sums = 2c88916eaf30d71200f8183be55f88a45363bf8301d01d1ce8f27b1da73df04d
+	source = https://github.com/ublue-os/uupd/archive/refs/tags/v1.6.0.tar.gz
+	sha256sums = 51bd83540164130d0c0059874ebaa18a8e12ffb45ad8ea03f4d8f5213ca2bfb2
 
 pkgname = uupd

@@ -14,7 +14,7 @@ optdepends=(bootc
   distrobox
   flatpak)
 source=(https://github.com/ublue-os/$pkgname/archive/refs/tags/v$pkgver.tar.gz)
-sha256sums=('2c88916eaf30d71200f8183be55f88a45363bf8301d01d1ce8f27b1da73df04d')
+sha256sums=('51bd83540164130d0c0059874ebaa18a8e12ffb45ad8ea03f4d8f5213ca2bfb2')
 
 build() {
   cd "$pkgname-$pkgver"
